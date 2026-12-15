@@ -1,16 +1,24 @@
 cask "ecopaste" do
-  arch arm: "aarch64", intel: "x64"
+  arch arm: "arm64", intel: "x64"
 
-  version "1.1.0"
-  sha256 arm:   "6f2adb553825ab561413da1185be7c858c279ed7781d539a0ad2a945bfcb0354",
-         intel: "86b0daf3e17a0539058a375918a11116beed4fb169d74735788f04f1ba460e68"
+  version "2.0.0"
+  sha256 arm:   "ab81fae875437fb630cf8a4a61f4c8b747cbd79a718aabfc011c6204a0c306e8",
+         intel: "f81274f14c0939a1c11a97ccc252f4d844a85011a228450a21c8165b2c164b67"
 
-  url "https://github.com/EcoPasteHub/EcoPaste/releases/download/v#{version}/EcoPaste_#{version}_#{arch}.app.tar.gz"
+  url "https://github.com/ayangweb/EcoPaste/releases/download/v#{version}/ecopaste-#{version}-macos-#{arch}.dmg"
   name "EcoPaste"
-  desc "Open source clipboard management tool"
-  homepage "https://github.com/EcoPasteHub/EcoPaste"
+  desc "Desktop application"
+  homepage "https://github.com/ayangweb/EcoPaste"
 
+  auto_updates true
   depends_on :macos
 
   app "EcoPaste.app"
+
+  zap trash: [
+    "~/Library/Application Support/com.ayangweb.eco-paste",
+    "~/Library/Caches/com.ayangweb.eco-paste",
+    "~/Library/Logs/com.ayangweb.eco-paste",
+    "~/Library/Preferences/com.ayangweb.eco-paste.plist",
+  ]
 end
