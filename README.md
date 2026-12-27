@@ -1,25 +1,23 @@
-1. 添加 EcoPaste 的 tap 源：
+# Homebrew-EcoPaste
+
+[EcoPaste](https://github.com/ayangweb/EcoPaste) 的 Homebrew Cask / Homebrew Cask for EcoPaste.
+
+## Install / 安装
 
 ```bash
 brew tap ayangweb/EcoPaste
-```
-
-2. 安装：
-
-```bash
 brew install --cask ecopaste
 ```
 
-3. 更新：
+## Update / 更新
 
 ```bash
 brew upgrade --cask ecopaste
 ```
 
-4. 卸载：
+## Uninstall / 卸载
 
 ```bash
 brew uninstall --cask ecopaste
-
 brew untap ayangweb/EcoPaste
 ```
