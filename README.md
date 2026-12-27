@@ -1,23 +1,25 @@
-# Homebrew-EcoPaste
+<h1 align="center">Homebrew-EcoPaste</h1>
 
-English | [简体中文](./README.zh-CN.md)
+<p align="center">
+  English | <a href="./README.zh-CN.md">简体中文</a>
+</p>
 
-Homebrew Cask for [EcoPaste](https://github.com/ayangweb/EcoPaste).
+<p align="center">Homebrew Cask for <a href="https://github.com/ayangweb/EcoPaste">EcoPaste</a>.</p>
 
-## Install
+<h2 align="center">Install</h2>
 
 ```bash
 brew tap ayangweb/EcoPaste
 brew install --cask ecopaste
 ```
 
-## Update
+<h2 align="center">Update</h2>
 
 ```bash
 brew upgrade --cask ecopaste
 ```
 
-## Uninstall
+<h2 align="center">Uninstall</h2>
 
 ```bash
 brew uninstall --cask ecopaste

@@ -1,23 +1,25 @@
-# Homebrew-EcoPaste
+<h1 align="center">Homebrew-EcoPaste</h1>
 
-[English](./README.md) | 简体中文
+<p align="center">
+  <a href="./README.md">English</a> | 简体中文
+</p>
 
-[EcoPaste](https://github.com/ayangweb/EcoPaste) 的 Homebrew Cask。
+<p align="center"><a href="https://github.com/ayangweb/EcoPaste">EcoPaste</a> 的 Homebrew Cask。</p>
 
-## 安装
+<h2 align="center">安装</h2>
 
 ```bash
 brew tap ayangweb/EcoPaste
 brew install --cask ecopaste
 ```
 
-## 更新
+<h2 align="center">更新</h2>
 
 ```bash
 brew upgrade --cask ecopaste
 ```
 
-## 卸载
+<h2 align="center">卸载</h2>
 
 ```bash
 brew uninstall --cask ecopaste
