@@ -6,20 +6,20 @@
 
 <p align="center"><a href="https://github.com/ayangweb/EcoPaste">EcoPaste</a> 的 Homebrew Cask。</p>
 
-<h3 align="center">安装</h3>
+## 安装
 
 ```bash
 brew tap ayangweb/EcoPaste
 brew install --cask ecopaste
 ```
 
-<h3 align="center">更新</h3>
+## 更新
 
 ```bash
 brew upgrade --cask ecopaste
 ```
 
-<h3 align="center">卸载</h3>
+## 卸载
 
 ```bash
 brew uninstall --cask ecopaste
