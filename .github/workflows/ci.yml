@@ -19,8 +19,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Tap cask
+        run: |
+          brew tap --force ayangweb/EcoPaste "$GITHUB_WORKSPACE"
+          brew trust --tap ayangweb/ecopaste
+
       - name: Audit cask
-        run: brew audit --cask --online --strict Casks/ecopaste.rb
+        run: brew audit --cask --strict ayangweb/ecopaste/ecopaste
 
       - name: Check style
-        run: brew style --cask Casks/ecopaste.rb
+        run: brew style --cask ayangweb/ecopaste/ecopaste
