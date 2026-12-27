@@ -6,20 +6,20 @@
 
 <p align="center">Homebrew Cask for <a href="https://github.com/ayangweb/EcoPaste">EcoPaste</a>.</p>
 
-<h2 align="center">Install</h2>
+<h3 align="center">Install</h3>
 
 ```bash
 brew tap ayangweb/EcoPaste
 brew install --cask ecopaste
 ```
 
-<h2 align="center">Update</h2>
+<h3 align="center">Update</h3>
 
 ```bash
 brew upgrade --cask ecopaste
 ```
 
-<h2 align="center">Uninstall</h2>
+<h3 align="center">Uninstall</h3>
 
 ```bash
 brew uninstall --cask ecopaste
