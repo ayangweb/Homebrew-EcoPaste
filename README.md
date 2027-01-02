@@ -1,8 +1,7 @@
 ## Install
 
 ```bash
-brew tap ayangweb/EcoPaste
-brew install --cask ecopaste
+brew install --cask ayangweb/EcoPaste/ecopaste
 ```
 
 ## Update
